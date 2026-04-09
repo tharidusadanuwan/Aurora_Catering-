@@ -1,0 +1,416 @@
+/* order.css – Styles specifically for the Order Page */
+
+/* General Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 1%;
+}
+
+.img-responsive {
+    width: 100%;
+}
+
+.img-curve {
+    border-radius: 15px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-white {
+    color: white;
+}
+
+.clearfix {
+    clear: both;
+    float: none;
+}
+
+/* Links */
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #f6a836;
+}
+
+/* Buttons */
+.btn {
+    padding: 1%;
+    border: none;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+
+.btn-primary {
+    background-color: #f6a836;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background-color: #d38717;
+}
+
+/* Headings */
+h2 {
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 2%;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+/* Navbar */
+.logo {
+    width: 4%;
+    float: left;
+}
+
+.menu {
+    line-height: 60px;
+}
+
+.menu ul {
+    list-style-type: none;
+}
+
+.menu ul li {
+    display: inline;
+    padding: 1%;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url('../images/bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Food Search (Top Order Section) */
+.food-search {
+    padding: 2.5% 0; 
+    margin-top: 0;  
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.food-search h3 {
+    font-size: 3.5rem;
+    margin-bottom: 1%;
+    font-weight: bold;
+    color: #f6a836;
+}
+
+.food-search h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1%;
+    font-style: italic;
+}
+
+/* Order Form */
+.order {
+    width: 50%;
+    margin: 0 auto;
+}
+
+fieldset {
+    border: 1px solid white;
+    margin: 5% 0; /* reduced from 5% to bring it closer */
+    padding: 3%;
+    border-radius: 5px;
+}
+
+.order-label {
+    margin-bottom: 1%;
+    font-weight: bold;
+}
+
+.input-responsive {
+    width: 96%;
+    padding: 1%;
+    margin-bottom: 3%;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.food-menu-img {
+    width: 20%;
+    float: left;
+}
+
+.food-menu-desc {
+    width: 70%;
+    float: left;
+    margin-left: 8%;
+}
+
+.food-price {
+    font-size: 1.2rem;
+    margin: 2% 0;
+}
+
+.food-detail {
+    font-size: 1rem;
+    color: #777f8b;
+}
+
+/* Social Icons */
+.social ul {
+    list-style-type: none;
+}
+
+.social ul li {
+    display: inline;
+    padding: 1%;
+}
+
+/* Footer */
+.footer {
+    background: #181818;
+    padding: 2% 0;
+    margin-top: 2%;
+}
+
+
+
+/* Navbar / Header */
+.logo{
+    width: 4%;
+    float: left;
+}
+.menu{
+    line-height: 60px;
+}
+.menu ul{
+    list-style-type: none;
+}
+.menu ul li{
+    display: inline;
+    padding: 1%;
+    font-weight: bold;
+}
+
+/* Navbar / Header */
+.logo{
+    width: 4%;
+    float: left;
+}
+.menu{
+    line-height: 60px;
+}
+.menu ul{
+    list-style-type: none;
+}
+.menu ul li{
+    display: inline;
+    padding: 1%;
+    font-weight: bold;
+}
+
+/* Modal Background */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+}
+
+/* Modal Box */
+.modal-content {
+    background-color: #161616;
+    margin: 8% auto;
+    padding: 25px;
+    width: 450px;
+    height: auto;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Close Button */
+.close {
+    float: left;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Form Inputs inside modal */
+.modal-content input[type="text"],
+.modal-content input[type="email"],
+.modal-content input[type="password"] {
+    width: 100%;
+    padding: 5px;
+    height: 25px;
+    margin: 10px 0;
+}
+
+/* Modal buttons */
+.btn-login{
+    background-color: #f6a836;
+    color: white;
+    cursor: pointer;
+    padding: 0.6%;
+    border: none;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+.btn-login:hover{
+    background-color: #d38717;
+}
+.btn-form{
+    background-color: #f6a836;
+    color: white;
+    cursor: pointer;
+    border: none;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 25px;
+}
+
+
+
+
+/* ===== FOOTER ===== */
+
+.site-footer {
+    background-color: #0f0f0f;
+    padding-top: 3%;
+    color: #ddd;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    width: 30%;
+}
+
+.footer-box h3,
+.footer-box h4 {
+    color: #f6a836;
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-box ul li {
+    margin-bottom: 8px;
+}
+
+.footer-box ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.footer-box ul li a:hover {
+    color: #f6a836;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    margin-top: 2%;
+    padding: 1.5% 0;
+    border-top: 1px solid #222;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.footer-bottom span {
+    color: #f6a836;
+    font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media only screen and (max-width:768px) {
+    .footer-box {
+        width: 100%;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .footer-grid {
+        text-align: center;
+    }
+}
+
+
+/* Mobile Styles */
+@media only screen and (max-width:768px) {
+    .logo {
+        width: 20%;
+        float: none;
+        margin: 1% auto;
+    }
+
+    .menu ul {
+        text-align: center;
+    }
+
+    .food-search h3 {
+        font-size: 2rem;
+    }
+
+    .order {
+        width: 100%;
+    }
+
+    .food-menu-img, .food-menu-desc {
+        width: 100%;
+        float: none;
+        margin: 0;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 2%;
+    }
+}

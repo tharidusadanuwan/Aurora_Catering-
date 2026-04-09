@@ -1,0 +1,823 @@
+/* 
+    Author: Vijay Thapa;
+    Theme: Restaurant Food Order;
+    version: 1.0;
+*/
+
+/* CSS for All */
+*{
+    margin: 0 0;
+    padding: 0 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+}
+
+
+/*new adding*/
+
+/* Modal Background */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+}
+
+/* Modal Box */
+.modal-content {
+    background-color: #161616;
+    margin: 8% auto;
+    padding: 25px;
+    width: 450px;
+    height: auto;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Close Button */
+.close {
+    float: left;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Form Inputs */
+.modal-content input[type="text"],
+.modal-content input[type="email"],
+.modal-content input[type="password"] {
+    width: 100%;
+    padding: 5px;
+    height: 25px;
+    margin: 10px 0;
+    position: relative;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+
+.btn-login{
+    background-color: #f6a836;
+    color: white;
+    cursor: pointer;
+    
+    padding: 0.6%;
+    border: none;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+
+.btn-login:hover{
+    color: white;
+    background-color: #d38717;
+}
+
+.btn-form{
+    background-color: #f6a836;
+    color: white;
+    cursor: pointer;
+    border: none;
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 25px;
+
+}
+
+
+/*new adding*/
+
+.container{
+    width: 80%;
+    margin: 0 auto;
+    padding: 1%;
+
+}
+.img-responsive{
+    width: 100%;
+}
+.img-curve{
+    border-radius: 15px;
+}
+
+.text-right{
+    text-align: right;
+}
+.text-center{
+    text-align: center;
+}
+.text-left{
+    text-align: left;
+}
+.text-white{
+    color: white;
+}
+
+.clearfix{
+    clear: both;
+    float: none;
+}
+
+a{
+    color: #ffff;
+    text-decoration: none;
+}
+a:hover{
+    color: #f6a836;
+}
+
+.btn{
+    padding: 1%;
+    border: none;
+    font-size: 1rem;
+    border-radius: 5px;
+}
+.btn-primary{
+    background-color: #f6a836;
+    color: white;
+    cursor: pointer;
+}
+.btn-primary:hover{
+    color: white;
+    background-color: #d38717;
+}
+h2{
+    color: #ffffff;
+    font-size: 2rem;
+    margin-bottom: 2%;
+}
+h3{
+    font-size: 1.5rem;
+}
+.float-container{
+    position: relative;
+}
+.float-text{
+    position: absolute;
+    bottom: 50px;
+    left: 40%;
+}
+fieldset{
+    border: 1px solid white;
+    margin: 5%;
+    padding: 3%;
+    border-radius: 5px;
+}
+
+
+/* CSSS for navbar section */
+
+.logo{
+    width: 4%;
+
+    float: left;
+}
+.menu{
+    line-height: 60px;
+}
+.menu ul{
+    list-style-type: none;
+}
+
+.menu ul li{
+    display: inline;
+    padding: 1%;
+    font-weight: bold;
+}
+
+.hero-section {
+    background-image: url('../images/bg.png'); /* or whatever path your image is */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* CSS for Food SEarch Section */
+
+.food-search{
+    padding: 7% 0;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 5%;
+}
+
+.food-search h3 {
+    font-size: 3.5rem;
+    margin-bottom: 1%;
+    font-weight: bold;
+    color: #f6a836;
+}
+
+.food-search h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1%;
+    font-style: italic; /* optional */
+}
+
+.food-search input[type="search"]{
+    width: 50%;
+    padding: 1%;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+}
+
+
+
+
+
+
+
+/* CSS for Categories */
+.categories{
+    padding: 4% 0;
+    background-color: #2b2b2b;
+}
+
+.box-3{
+    width: 28%;
+    float: left;
+    margin: 2%;
+}
+
+
+
+.food-categories {
+    padding: 40px 0;
+    background-color: #2b2b2b;
+    text-align: center;
+}
+
+.food-categories-title {
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Wrapper to position arrows */
+.categories-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* center the scroll container */
+}
+
+/* Scrollable container */
+.food-categories-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 0;
+    flex: 1;
+    justify-content: center; /* center items initially */
+}
+
+/* Hide scrollbar */
+.food-categories-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+/* Category box */
+.food-category-box {
+    flex: 0 0 auto;
+    width: 200px;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    background-color: #111;
+}
+
+.food-category-box:hover {
+    transform: scale(1.05);
+}
+
+.food-category-box img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food-category-title {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #fff;
+    background-color: rgba(0,0,0,0.5);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 90%;
+}
+
+/* Scroll buttons */
+.scroll-btn {
+    background-color: rgba(0,0,0,0.5);
+    border: none;
+    color: #fff;
+    font-size: 2rem;
+    padding: 0 10px;
+    cursor: pointer;
+    border-radius: 50%;
+    position: relative;
+    z-index: 10;
+    transition: background 0.3s ease;
+}
+
+.scroll-btn:hover {
+    background-color: rgba(246,168,54,0.8);
+}
+
+.left-btn {
+    margin-right: 5px;
+}
+
+.right-btn {
+    margin-left: 5px;
+}
+
+
+
+/* Food Menu Section */
+.food-menu {
+    background-color: #181818;
+    padding: 4% 0;
+}
+
+/* Food Menu Boxes */
+.food-menu-box {
+    width: 43%;
+    margin: 1%;
+    padding: 2%;
+    float: left;
+    background-color: #111111;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    min-height: 180px; /* ensures all boxes have same height */
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
+}
+
+.food-menu-box:hover {
+    transform: scale(1.03);
+}
+
+/* Food Image */
+.food-menu-img {
+    width: 35%;
+    flex-shrink: 0;
+}
+
+.food-menu-img img {
+    width: 100%;
+    height: 150px;      /* fixed height for all images */
+    object-fit: cover;  /* crop without stretching */
+    border-radius: 10px;
+}
+
+/* Food Description */
+.food-menu-desc {
+    width: 60%;
+    margin-left: 5%;
+    color: #fff;
+}
+
+.food-menu-desc h4 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.food-price {
+    font-size: 1.1rem;
+    margin: 5px 0;
+    color: #f6a836;
+}
+
+.food-detail {
+    font-size: 0.95rem;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+/* Order Button */
+.food-menu-desc .btn {
+    padding: 8px 15px;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    background-color: #f6a836;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.food-menu-desc .btn:hover {
+    background-color: #d38717;
+}
+
+/* Clearfix */
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* Responsive Design */
+@media only screen and (max-width: 768px) {
+    .food-menu-box {
+        width: 100%;
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .food-menu-img, .food-menu-desc {
+        width: 100%;
+        margin: 0;
+    }
+
+    .food-menu-img img {
+        height: 200px;
+        margin-bottom: 10px;
+    }
+}
+
+
+
+
+/* CSS for Social */
+.social ul{
+    list-style-type: none;
+}
+.social ul li{
+    display: inline;
+    padding: 1%;
+}
+
+/* for Order Section */
+.order{
+    width: 50%;
+    margin: 0 auto;
+}
+.input-responsive{
+    width: 96%;
+    padding: 1%;
+    margin-bottom: 3%;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+.order-label{
+    margin-bottom: 1%; 
+    font-weight: bold;
+}
+
+
+
+
+/* Orders Lists */
+h3 {
+    margin-top: 20px;
+    color: #f6a836;
+}
+
+.orders-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.orders-list li {
+    background: #222;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.orders-list li a {
+    color: white;
+    text-decoration: none;
+}
+
+.orders-list li a:hover {
+    color: #f6a836;
+}
+
+.orders-list li.completed {
+    background: #333;
+    color: #888;
+    cursor: not-allowed;
+}
+
+
+
+
+/* profile.css – Styles specifically for the Profile Page */
+
+/* Profile Details */
+.profile-details {
+    background-color: #181818;
+    padding: 2%;
+    margin-bottom: 3%;
+    border-radius: 10px;
+}
+
+.profile-details p {
+    margin-bottom: 1.5%;
+    font-size: 1.1rem;
+}
+
+.profile-details button {
+    background-color: #f6a836;
+    border: none;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.profile-details button:hover {
+    background-color: #d38717;
+}
+
+/* Only target orders list, not navbar */
+.orders-list ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.orders-list ul li {
+    background-color: #222;
+    padding: 1%;
+    margin-bottom: 1%;
+    border-radius: 5px;
+}
+
+.orders-list ul li a {
+    display: block;
+    width: 100%;
+    color: white;
+    text-decoration: none;
+}
+
+.orders-list ul li a:hover {
+    color: #f6a836;
+}
+
+
+
+
+/* ===== FOOTER ===== */
+
+.site-footer {
+    background-color: #0f0f0f;
+    padding-top: 3%;
+    color: #ddd;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-box {
+    width: 30%;
+}
+
+.footer-box h3,
+.footer-box h4 {
+    color: #f6a836;
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.footer-box ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-box ul li {
+    margin-bottom: 8px;
+}
+
+.footer-box ul li a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.footer-box ul li a:hover {
+    color: #f6a836;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    margin-top: 2%;
+    padding: 1.5% 0;
+    border-top: 1px solid #222;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.footer-bottom span {
+    color: #f6a836;
+    font-weight: bold;
+}
+
+/* Mobile Responsive */
+@media only screen and (max-width:768px) {
+    .footer-box {
+        width: 100%;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .footer-grid {
+        text-align: center;
+    }
+}
+
+
+
+/* ===== CONTACT PAGE ===== */
+
+.contact-subtitle {
+    margin-bottom: 3%;
+    font-size: 1rem;
+    color: #ccc;
+}
+
+/* Layout */
+.contact-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 4%;
+    margin-top: 3%;
+}
+
+/* Contact Info Box */
+.contact-info {
+    width: 40%;
+    background-color: #181818;
+    padding: 3%;
+    border-radius: 10px;
+}
+
+.contact-info h3 {
+    color: #f6a836;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 12px;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Contact Form */
+.contact-form {
+    width: 55%;
+    background-color: #181818;
+    padding: 3%;
+    border-radius: 10px;
+}
+
+.contact-form h3 {
+    color: #f6a836;
+    margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #222;
+    color: white;
+    font-size: 0.95rem;
+}
+
+.contact-form textarea {
+    resize: none;
+    height: 120px;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #aaa;
+}
+
+/* Button */
+.contact-form .btn-form {
+    background-color: #f6a836;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.contact-form .btn-form:hover {
+    background-color: #d38717;
+}
+
+/* Mobile Responsive */
+@media only screen and (max-width: 768px) {
+    .contact-wrapper {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
+
+
+
+
+/* CSS for Mobile Size or Smaller Screen */
+
+@media only screen and (max-width:768px){
+    .logo{
+        width: 40%;
+        float: none;
+        margin: 1% auto;
+    }
+
+    .menu ul{
+        text-align: center;
+    }
+
+    .food-search input[type="search"]{
+        width: 90%;
+        padding: 2%;
+        margin-bottom: 3%;
+    }
+
+    .btn{
+        width: 91%;
+        padding: 2%;
+    }
+
+    .food-search{
+        padding: 10% 0;
+    }
+
+    .categories{
+        padding: 20% 0;
+    }
+    h2{
+        margin-bottom: 10%;
+    }
+    .box-3{
+        width: 100%;
+        margin: 4% auto;
+    }
+
+    .food-menu{
+        padding: 20% 0;
+    }
+
+    .food-menu-box{
+        width: 90%;
+        padding: 5%;
+        margin-bottom: 5%;
+    }
+    .social{
+        padding: 5% 0;
+    }
+    .order{
+        width: 100%;
+    }
+}

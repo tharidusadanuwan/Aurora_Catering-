@@ -1,0 +1,296 @@
+/* admin Css */
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* light background */
+    color: #000; /* text color */
+    height: 100vh; /* full height */
+}
+
+
+.admin-form-container {
+    background-color: #1f1f1f;
+    padding: 30px;
+    border-radius: 8px;
+    width: 350px;
+    text-align: center;
+}
+
+.admin-form-container h2 {
+    margin-bottom: 20px;
+}
+
+.admin-form-container input[type="text"],
+.admin-form-container input[type="password"] {
+    width: 90%;           /* make them smaller than 100% */
+    padding: 10px;
+    margin: 10px auto;    /* auto left/right margin centers them */
+    display: block;       /* needed for margin auto to work */
+    border: none;
+    border-radius: 4px;
+}
+
+
+.btn-admin {
+    background-color: #f6a836;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 90%;
+}
+
+.btn-admin:hover {
+    background-color: #d38717;
+}
+
+.error {
+    color: #ff4d4d;
+    margin-bottom: 10px;
+}
+
+.admin-form-container a {
+    color: #f6a836;
+    text-decoration: none;
+}
+
+.admin-form-container a:hover {
+    text-decoration: underline;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.admin-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+
+
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background-color: #161616;
+    color: white;
+    padding: 20px;
+    min-height: 100vh; /* ensures it stretches full height */
+    box-sizing: border-box;
+}
+
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 4px;
+}
+
+.sidebar ul li a:hover {
+    background-color: #f6a836;
+    color: #000;
+}
+
+.sidebar ul li a.logout {
+    background-color: #d9534f;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.sidebar ul li a.logout:hover {
+    background-color: #c9302c;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 20px;
+    background-color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .admin-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        text-align: center;
+    }
+    .main-content {
+        padding: 10px;
+    }
+}
+
+
+
+
+/* Header */
+.admin-header {
+    display: flex;
+    justify-content: center; /* center brand */
+    align-items: center;
+    position: relative;
+    padding: 15px 25px;
+    background-color: #161616;
+    color: #fff;
+}
+
+.admin-header .admin-user {
+    position: absolute;
+    right: 25px; /* keep user info on right */
+}
+
+
+.admin-header .brand h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.admin-header .brand p {
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.admin-user {
+    font-size: 14px;
+}
+
+
+.categories .container {
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.categories a {
+    display: inline-block; /* keep boxes in a row */
+}
+
+
+
+.category-container h2 {
+    margin-bottom: 20px;
+}
+
+.category-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.category-container table, th, td {
+    border: 1px solid #ccc;
+}
+
+.category-container th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+.category-container img {
+    border-radius: 5px;
+}
+
+.btn-add{
+    background-color:  #f6a836;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.btn-add:hover {
+    background-color: #d38717;
+}
+
+
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 8% auto;
+    padding: 20px;
+    width: 400px;
+    border-radius: 8px;
+    color: #000;
+}
+
+.modal-content h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.modal-content .close {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.modal-content input[type="text"], 
+.modal-content input[type="file"],
+.modal-content select,
+.modal-content input[type="submit"] {
+    width: 95%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 4px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

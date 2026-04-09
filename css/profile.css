@@ -1,0 +1,221 @@
+/* profile.css – Styles specifically for the Profile Page + Navbar */
+
+/* General Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 1%;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.text-white {
+    color: white;
+}
+
+.clearfix {
+    clear: both;
+    float: none;
+}
+
+
+
+
+h3 {
+    font-size: 1.5rem;
+}
+
+/* Navbar / Header */
+.logo {
+    width: 4%;
+    float: left;
+}
+
+.menu {
+    line-height: 60px;
+}
+
+.menu ul {
+    list-style-type: none;
+}
+
+.menu ul li {
+    display: inline;
+    padding: 1%;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url('../images/bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 5% 0;
+}
+
+/* Profile Details */
+.profile-details {
+    background-color: #181818;
+    padding: 2%;
+    margin-bottom: 3%;
+    border-radius: 10px;
+}
+
+.profile-details p {
+    margin-bottom: 1.5%;
+    font-size: 1.1rem;
+}
+
+.profile-details button {
+    background-color: #f6a836;
+    border: none;
+    color: white;
+    padding: 3px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.profile-details button:hover {
+    background-color: #d38717;
+}
+
+/* Orders List */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+ul li {
+    background-color: #222;
+    padding: 1%;
+    margin-bottom: 1%;
+    border-radius: 5px;
+}
+
+ul li a {
+    display: block;
+    width: 100%;
+    color: white;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    color: #f6a836;
+}
+
+/* Completed orders gray out */
+ul.completed li {
+    background-color: #333;
+    color: #777;
+    cursor: not-allowed;
+}
+
+ul.completed li:hover {
+    color: #777;
+}
+
+/* Modal Background */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+}
+
+/* Modal Box */
+.modal-content {
+    background-color: #161616;
+    margin: 8% auto;
+    padding: 25px;
+    width: 400px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Close Button */
+.close {
+    float: left;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Form Inputs inside modal */
+.modal-content input[type="text"],
+.modal-content input[type="email"],
+.modal-content input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+/* Float text and fieldset (from original style.css) */
+.float-container {
+    position: relative;
+}
+.float-text {
+    position: absolute;
+    bottom: 50px;
+    left: 40%;
+}
+fieldset {
+    border: 1px solid white;
+    margin: 5%;
+    padding: 3%;
+    border-radius: 5px;
+}
+
+/* Mobile Styles */
+@media only screen and (max-width:768px) {
+    .logo {
+        width: 20%;
+        float: none;
+        margin: 1% auto;
+    }
+
+    .menu ul {
+        text-align: center;
+    }
+
+    .profile-details {
+        width: 95%;
+        margin: 0 auto 3%;
+    }
+
+    ul li {
+        font-size: 0.9rem;
+        padding: 2%;
+    }
+
+    .modal-content {
+        width: 90%;
+    }
+}
